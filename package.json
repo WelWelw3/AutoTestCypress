@@ -1,0 +1,16 @@
+{
+  "name": "AutoTestCypress",
+  "version": "1.0.0",
+  "description": "Auto teste Cypress para buscar o termo Pacto Soluções no Yahoo e Buscar a data de atualização do termo de segurança do UOL",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Welington",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^14.5.3",
+    "cypress-xpath": "^2.0.1"
+  }
+}
